@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo dos Escudos</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js" defer></script>
+</head>
+<body>
+  <div id="login">
+    <h2>Digite seu nome para jogar:</h2>
+    <input type="text" id="nome" placeholder="Seu nome">
+    <button id="entrar">Entrar</button>
+  </div>
+
+  <div id="game" style="display:none;">
+    <h1>Qual é o escudo?</h1>
+    <div id="container">
+      <div class="timer-wrapper">
+        <svg class="timer-svg" width="100" height="100">
+          <circle class="timer-bg" cx="50" cy="50" r="45"/>
+          <circle id="timer-circle" class="timer-circle" cx="50" cy="50" r="45"/>
+        </svg>
+        <div id="timer-text" class="timer-text">10</div>
+      </div>
+      <img id="escudo" src="" alt="Escudo aparecerá aqui">
+    </div>
+
+    <div id="alternativas"></div>
+
+    <div id="ranking">
+      <h2>Ranking</h2>
+      <ul id="lista-ranking"></ul>
+    </div>
+  </div>
+</body>
+</html>
